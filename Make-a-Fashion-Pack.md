@@ -182,6 +182,16 @@ Example of a custom drawn axe (equally used in the base pack provided by JustFas
 
 ### Register Aesthetic Weapon Items 
 Register Item weapons are now exactly the same as the other modeled weapons.  
+To differentiate the rendering between custom models and flat item textures, you only need to add a prefix to the name in your fashion_pack_name.json.  
+  
+Here's an example :  
+```
+"weapon_models" : ["item/relax"]
+```  
+
+**- The path for the texture will be read out of the json file.**  
+**- It is good practice to put your texture in "textures / fashion_pack_name / weapons "**  
+
 
 # Final Note  
 If you happen to struggle still, you can always join my Discord channel and I'll answer any question as soon as I can !  
