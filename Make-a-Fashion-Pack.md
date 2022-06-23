@@ -2,6 +2,10 @@
 a Fashion Pack is an ornamented ResourcePack.  
 I suggest you read up on Resource Packs [here](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack).  
 
+### Demo Pack  
+https://github.com/ArtixAllMighty/JustFashion/wiki/Demo-Resource-Pack  
+Feel free to download a demo pack to ensure you got the correct folder structure  
+
 # Fashion Pack Conventions  
 * Write in all lowercase  
 * Preferably work in clothing sets. End-Users find it to be easier to navigate trough and combine clothing  
