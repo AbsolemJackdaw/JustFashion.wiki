@@ -120,6 +120,7 @@ Sets allow for a quick addition of a helmet, chest and pants **or** boots.
   
 **CON :**  
 * the mod cannot seperate legs from boots  
+* therefor, legs still have to be added trough the 'legs' folder and json tag, to profit from the usage of the legs and body texturing
 
 the 'sets' folder goes next to the head, body, ... folders
 
