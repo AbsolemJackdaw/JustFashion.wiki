@@ -98,11 +98,34 @@ If you followed these instructions correctly, and have read the tutorial on Reso
                     |       flowers.png
                     |       my_set_name.png
                     |
-                    \---pants
-                            my_set_name.png
+                    +---pants
+                    |       my_set_name.png
+                    |
+                    \---sets
 ```
 
 If you have added clothes, or dont want to add clothes, you can always
+
+## Sets (1.19.2 5.3.1.0 and up)  
+1.19.2 has had an experimental section, not mentioned above.  
+The introduction of sets adds the possibility to drag and drop a **skin file** into a subfolder called 'sets'.  
+
+By '**skin file**', we mean the regular, minecraft skin layout. 
+
+Sets allow for a quick addition of a helmet, chest and pants **or** boots.  
+
+**PRO :**  
+* your entire outfit fits in one texture  
+* the layout is familiar and used for every other skin texture in the game  
+  
+**CON :**  
+* the mod cannot seperate legs from boots  
+
+the 'sets' folder goes next to the head, body, ... folders
+
+![](https://i.imgur.com/bNKUEnM.png)  
+
+
 
 # Add Aesthetic Shield and Armor Replacements  
 For Shields and Weapons alike , you can model your own item. Here's the one I found on the internet and edited in BlockBench to my own modeling needs.  
